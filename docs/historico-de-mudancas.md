@@ -6,6 +6,14 @@
 
 Use `CHANGELOG.md` na raiz para releases Keep a Changelog. Este arquivo guarda o detalhe por data.
 
+## 2026-11-28
+
+### Estrutura do pacote (issue #3)
+
+- Decisão: manter repositório único (cenário A); não segregação por skill nem por grupo.
+- Registro em [arquitetura](arquitetura.md) (levantamento, comparação A/B/C, justificativa, gatilho de revisão).
+- Sem criação de repositórios, move de pastas ou mudança nos comandos `npx skills add`.
+
 ## 2026-11-20
 
 ### Skill readme

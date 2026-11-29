@@ -19,6 +19,7 @@ Ver `package.json` e [ambiente-e-operacao](ambiente-e-operacao.md).
 1. Living docs canônicos (board#7): os 12 documentos do índice abaixo existem neste repositório.
 2. Código vence documentação; atualize o dono no mesmo turno em que o comportamento mudar.
 3. README é pitch vendável; setup/ops ficam em `docs/ambiente-e-operacao.md`.
+4. Pacote em **repositório único** (não segregado por skill/grupo); detalhe e gatilho de revisão em [arquitetura](arquitetura.md).
 
 ## Estado atual
 
