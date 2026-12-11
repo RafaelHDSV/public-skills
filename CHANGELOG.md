@@ -7,6 +7,10 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ## [Unreleased]
 
+### Removido
+
+- Skill **cherry-pick-env-prs** (permanece só no hub privado).
+
 ### Adicionado
 
 - Skill **readme**: README.md + README.en.md no padrão produto (lockup, hero, galeria, setup, script de captura).

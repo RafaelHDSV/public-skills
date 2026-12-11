@@ -78,7 +78,6 @@ npx skills add RafaelHDSV/public-skills --skill pr-review
 
 ## 🔗 Pairs with
 
-- [`cherry-pick-env-prs`](../cherry-pick-env-prs/README.en.md): reviewing the PRs it ported.
 - [`ui-audit`](../ui-audit/README.en.md): the visual side of a delivery.
 
 ## 📄 License

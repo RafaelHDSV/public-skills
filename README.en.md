@@ -4,11 +4,11 @@
 
 <p align="center">
   <strong>Ready-to-install agent skills, each with its own README.</strong><br>
-  Branding, UI, README, audits, standup, environment cherry-picks and PR review, with explicit contracts for what the agent may and may not do.
+  Branding, UI, README, audits, standup and PR review, with explicit contracts for what the agent may and may not do.
 </p>
 
 <p align="center">
-  <img alt="Skills" src="https://img.shields.io/badge/skills-8-2563eb">
+  <img alt="Skills" src="https://img.shields.io/badge/skills-7-2563eb">
   <img alt="Format" src="https://img.shields.io/badge/format-SKILL.md-7c3aed">
   <img alt="Install" src="https://img.shields.io/badge/npx-skills%20add-cb3837?logo=npm&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
@@ -36,8 +36,7 @@ Click a name to open that skill's README. Each skill folder has a `README.md` (p
 | [**readme**](readme) | Sellable README.md + README.en.md, with screens captured by script | `logo` |
 | [**ui-audit**](ui-audit) | UI/UX audit in light and dark, measured and seen, read-only | `frontend-design` |
 | [**daily-standup**](daily-standup) | Short standup, every name, linked cards, up to 2000 characters | |
-| [**cherry-pick-env-prs**](cherry-pick-env-prs) | Ports a merged PR to environment branches without pollution | `pr-review` |
-| [**pr-review**](pr-review) | Review as local markdown; GitHub only with `--comment`, and only as pending | `cherry-pick-env-prs` |
+| [**pr-review**](pr-review) | Review as local markdown; GitHub only with `--comment`, and only as pending | `ui-audit` |
 
 ## 📦 Install
 
