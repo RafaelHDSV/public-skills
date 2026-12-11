@@ -26,7 +26,7 @@ Cada skill é uma pasta autocontida. Abra a pasta e o README dela mostra, sem le
 
 ## 🧩 As skills
 
-Clique no nome para abrir o README da skill.
+Clique no nome para abrir o README da skill (cada pasta tem também um espelho `README.en.md`).
 
 | Skill | Em uma frase | Combina com |
 |---|---|---|

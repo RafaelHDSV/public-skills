@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">← Catálogo de skills</a>
+  🇧🇷 Português · <a href="README.en.md">🇺🇸 English</a> · <a href="../README.md">← Catálogo de skills</a>
 </p>
 
 ## 🤔 O problema

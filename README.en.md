@@ -26,7 +26,7 @@ Each skill is a self-contained folder. Open it and its README shows, without rea
 
 ## 🧩 The skills
 
-Click a name to open that skill's README. (Skill READMEs are in Brazilian Portuguese.)
+Click a name to open that skill's README. Each skill folder has a `README.md` (pt-BR) and a `README.en.md` mirror.
 
 | Skill | In one sentence | Pairs with |
 |---|---|---|
