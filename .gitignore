@@ -1,3 +1,6 @@
 # Proposals and living docs are local working material, not part of the package
 .issues/
 docs/
+
+# Local-only archives (not published with the catalog)
+.archive/
